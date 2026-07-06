@@ -1,18 +1,23 @@
         .cabecalho{
-            background-color: rgb(205, 255, 244);
-            color:rgb(100, 130, 139);
+            background-color: rgba(94, 79, 56, 0.658);
+            color:rgb(77, 68, 51);
             text-align:center;
             max-width:800px;
+            margin:0 auto;
+            padding:16px;
         }
 
         .conteudo-principal{
-            background-color:rgb(205, 255, 244);
-            color:rgb(100, 130, 139);
+            background-color:rgba(119, 105, 84, 0.527);
+            color:rgb(75, 65, 52);
+            max-width:800px;
+            margin:0 auto;
+            padding:16px;
         }
 
         .imagem-principal{
-            width: 80px;
-            height: 80px;
+            width: 200px;
+            height: 200px;
         }
 
         .cabecalho-paragrafo{
@@ -21,7 +26,7 @@
 
         .conteudo-autor{
             font-weight:bold;
-            text-decortion: italic;
+            text-decoration: italic;
         }
 
         .conteudo-principal-texto{
