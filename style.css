@@ -1,6 +1,6 @@
         .cabecalho{
-            background-color: rgba(94, 79, 56, 0.658);
-            color:rgb(77, 68, 51);
+            background-color: rgba(254, 210, 255, 0.658);
+            color:rgb(78, 156, 167);
             text-align:center;
             max-width:800px;
             margin:0 auto;
@@ -8,8 +8,8 @@
         }
 
         .conteudo-principal{
-            background-color:rgba(119, 105, 84, 0.527);
-            color:rgb(75, 65, 52);
+            background-color:rgba(199, 255, 252, 0.527);
+            color:rgb(194, 105, 172);
             max-width:800px;
             margin:0 auto;
             padding:16px;
